@@ -1,0 +1,25 @@
+:root{
+  --bg:#0d0d0f;
+  --card:#17181c;
+  --text:#f4f4f6;
+  --muted:#b7b9c0;
+  --accent:#27e0a6;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}
+.container{max-width:980px;margin:0 auto;padding:24px}
+.site-header{padding:24px;text-align:center;border-bottom:1px solid #222}
+.site-header h1{margin:8px 0 0;font-size:clamp(28px,4vw,44px)}
+.subtitle{color:var(--muted);margin:8px 0 0}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));padding:24px 0}
+.card{background:var(--card);padding:20px;border-radius:12px;border:1px solid #23242a;transition:transform .2s ease, border-color .2s ease}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.card.disabled{opacity:.6;pointer-events:none}
+.card h2{margin:0 0 8px;font-size:20px;color:var(--accent)}
+.card p{margin:0;color:var(--muted)}
+.content h2{margin-top:0;color:var(--accent)}
+.points{margin:0;padding-left:18px}
+.points li{margin:6px 0}
+.back{display:inline-block;margin:8px 0 0 12px;color:var(--accent)}
+.site-footer{padding:24px;text-align:center;border-top:1px solid #222;color:var(--muted)}
